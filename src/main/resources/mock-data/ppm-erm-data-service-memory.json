@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-erm-data-service",
+          "namespace": "deltekcloud-production-prod-iad-1",
+          "pod": "ppm-erm-data-service-6d7c8b5a4-k8m2n",
+          "container": "ppm-erm-data-service"
+        },
+        "value": [1707734400, "4294967296"]
+      }
+    ]
+  },
+  "metadata": {
+    "memory_bytes": 4294967296,
+    "memory_gb": 4.0,
+    "memory_limit_gb": 6.0,
+    "utilization_percent": 66.7,
+    "jvm_heap_used_gb": 2.8,
+    "jvm_heap_committed_gb": 3.2,
+    "jvm_non_heap_used_gb": 0.6
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-cobra-process-service",
+          "namespace": "deltekcloud-production-prod-iad-1",
+          "pod": "ppm-cobra-process-service-6c9d8a5b3-q4n7p",
+          "container": "ppm-cobra-process-service"
+        },
+        "value": [1707734400, "3.18"]
+      }
+    ]
+  },
+  "metadata": {
+    "type": "java",
+    "framework": "Spring Boot",
+    "baseline_cores": 2.0,
+    "current_cores": 3.18,
+    "utilization_percent": 79.5,
+    "alert_threshold": 2.5,
+    "status": "WARNING",
+    "jvm_heap_used_gb": 4.8,
+    "jvm_heap_max_gb": 6.0,
+    "gc_time_percent": 6.5,
+    "thread_count": 198
+  }
+}

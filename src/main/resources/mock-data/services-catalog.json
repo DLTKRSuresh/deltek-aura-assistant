@@ -1,0 +1,112 @@
+{
+  "services": [
+    {
+      "name": "ppm-erm-data-service",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "ERM data aggregation and processing service",
+      "baseline": {
+        "cpu_cores": 2.0,
+        "memory_gb": 4.0,
+        "requests_per_second": 120,
+        "p95_latency_ms": 250
+      }
+    },
+    {
+      "name": "ppm-provisioning-service",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "Customer provisioning and lifecycle management",
+      "baseline": {
+        "cpu_cores": 1.5,
+        "memory_gb": 3.0,
+        "requests_per_second": 45,
+        "p95_latency_ms": 180
+      }
+    },
+    {
+      "name": "ppm-cobra-data-service",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "COBRA data ingestion and transformation",
+      "baseline": {
+        "cpu_cores": 3.5,
+        "memory_gb": 6.5,
+        "requests_per_second": 280,
+        "p95_latency_ms": 420
+      }
+    },
+    {
+      "name": "ppm-cobra-process-service",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "COBRA business logic processing engine",
+      "baseline": {
+        "cpu_cores": 3.2,
+        "memory_gb": 5.8,
+        "requests_per_second": 210,
+        "p95_latency_ms": 380
+      }
+    },
+    {
+      "name": "ppm-cobra-excel-reporting",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "COBRA Excel report generation service",
+      "baseline": {
+        "cpu_cores": 2.8,
+        "memory_gb": 5.2,
+        "requests_per_second": 35,
+        "p95_latency_ms": 1200
+      }
+    },
+    {
+      "name": "ppm-erm-agent",
+      "type": "python",
+      "framework": "FastAPI",
+      "description": "ERM data collection agent",
+      "baseline": {
+        "cpu_cores": 0.8,
+        "memory_gb": 1.2,
+        "requests_per_second": 85,
+        "p95_latency_ms": 120
+      }
+    },
+    {
+      "name": "ppm-erm-mcp",
+      "type": "python",
+      "framework": "FastAPI",
+      "description": "ERM Model Context Protocol server",
+      "baseline": {
+        "cpu_cores": 1.2,
+        "memory_gb": 2.0,
+        "requests_per_second": 95,
+        "p95_latency_ms": 150
+      }
+    },
+    {
+      "name": "harmony-ui",
+      "type": "javascript",
+      "framework": "React",
+      "description": "Harmony frontend application",
+      "baseline": {
+        "cpu_cores": 0.5,
+        "memory_gb": 0.8,
+        "requests_per_second": 450,
+        "p95_latency_ms": 45
+      }
+    },
+    {
+      "name": "document-agent",
+      "type": "java",
+      "framework": "Spring Boot",
+      "description": "Document processing and storage service",
+      "baseline": {
+        "cpu_cores": 1.8,
+        "memory_gb": 3.5,
+        "requests_per_second": 65,
+        "p95_latency_ms": 320
+      }
+    }
+  ]
+}

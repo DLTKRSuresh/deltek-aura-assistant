@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-erm-data-service",
+          "namespace": "deltekcloud-production-prod-iad-1",
+          "status": "500"
+        },
+        "value": [1707734400, "0.0042"]
+      }
+    ]
+  },
+  "metadata": {
+    "error_rate_percent": 0.42,
+    "errors_per_second": 0.5,
+    "total_errors_5m": 150,
+    "total_requests_5m": 35700,
+    "primary_error": "SocketTimeoutException",
+    "error_count_by_type": {
+      "SocketTimeoutException": 95,
+      "ConnectionRefusedException": 32,
+      "NullPointerException": 23
+    },
+    "status": "HEALTHY"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-erm-data-service",
+          "namespace": "deltekcloud-production-prod-iad-1",
+          "endpoint": "/api/v1/data/aggregate"
+        },
+        "value": [1707734400, "0.248"]
+      }
+    ]
+  },
+  "metadata": {
+    "p95_latency_seconds": 0.248,
+    "p95_latency_ms": 248,
+    "p50_latency_ms": 145,
+    "p99_latency_ms": 385,
+    "max_latency_ms": 1250,
+    "baseline_p95_ms": 250,
+    "status": "HEALTHY"
+  }
+}

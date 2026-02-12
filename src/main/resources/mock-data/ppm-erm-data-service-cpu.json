@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-erm-data-service",
+          "namespace": "deltekcloud-production-prod-iad-1",
+          "pod": "ppm-erm-data-service-6d7c8b5a4-k8m2n",
+          "container": "ppm-erm-data-service"
+        },
+        "value": [1707734400, "2.34"]
+      }
+    ]
+  },
+  "metadata": {
+    "type": "java",
+    "framework": "Spring Boot",
+    "baseline_cores": 2.0,
+    "current_cores": 2.34,
+    "utilization_percent": 58.5,
+    "jvm_heap_used_gb": 2.8,
+    "jvm_heap_max_gb": 4.0
+  }
+}

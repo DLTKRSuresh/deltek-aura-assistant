@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "service_name": "ppm-erm-data-service"
+        },
+        "value": [
+          1707734400,
+          "4294967296"
+        ]
+      }
+    ]
+  }
+}
